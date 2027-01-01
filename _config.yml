@@ -1,0 +1,3 @@
+# Only for previewing on your Mac. GitHub publishes the HTML files as they are.
+port: 4001 # cocoa.productions uses 4000, so both can run at once
+exclude: [Gemfile, Gemfile.lock]
