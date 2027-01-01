@@ -16,49 +16,72 @@
   <link rel="stylesheet" href="/css/style.css?v=2">
 </head>
 <body>
-<main>
-  <div class="hero">
-    <div class="ribbon">
-      <div class="ribbon-body">
-        <img src="/images/icon.png?v=2" width="128" height="128" alt="Bookmarklist app icon: a dark pushpin on a yellow bookmark ribbon, over a blue background">
-        <h1>Bookmarklist</h1>
-        <p class="tagline">Your bookmarks’ future is assured</p>
-        <p>A native Mac app for <a href="https://pinboard.in">Pinboard</a>. Your bookmarks sync in both directions, and you can work with them offline.</p>
-        <p><a class="button" href="mailto:hello@cocoa.productions?subject=Bookmarklist%20TestFlight&amp;body=Hi%2C%20please%20add%20me%20to%20the%20waiting%20list%20for%20the%20Bookmarklist%20beta.">Join waiting list (TestFlight)</a></p>
-        <p class="note">Requires macOS 27.</p>
+  <main>
+    <div class="hero">
+      <div class="ribbon">
+        <div class="ribbon-body">
+          <img src="/images/icon.png?v=2" width="128" height="128" alt="Bookmarklist app icon: a dark pushpin on a yellow bookmark ribbon, over a blue background">
+          <h1>Bookmarklist</h1>
+          <p class="tagline">Your bookmarks’ future is assured</p>
+          <p>A native Mac-first app for <a href="https://pinboard.in">Pinboard</a>.</p>
+          <p><a class="button" href="mailto:hello@cocoa.productions?subject=Bookmarklist%20TestFlight&amp;body=Hi%2C%20please%20add%20me%20to%20the%20waiting%20list%20for%20the%20Bookmarklist%20beta.">Join waiting list (TestFlight)</a></p>
+          <p class="note">Requires macOS 27, iOS 27</p>
+        </div>
+        <!-- Bottom of ribbon.svg from the app icon, same curves -->
+        <svg class="ribbon-tail" viewBox="415 570 450 120" aria-hidden="true">
+          <path d="M415,570 L865,570 L865,651.146693 C865,684.283929 823.913043,700.852547 794.565217,679.313344 L661.521739,583.215359 C648.804348,574.102619 631.195652,574.102619 618.478261,583.215359 L485.434783,679.313344 C456.086957,700.852547 415,684.283929 415,651.146693 Z"/>
+        </svg>
       </div>
-      <!-- Bottom of ribbon.svg from the app icon, same curves -->
-      <svg class="ribbon-tail" viewBox="415 570 450 120" aria-hidden="true">
-        <path d="M415,570 L865,570 L865,651.146693 C865,684.283929 823.913043,700.852547 794.565217,679.313344 L661.521739,583.215359 C648.804348,574.102619 631.195652,574.102619 618.478261,583.215359 L485.434783,679.313344 C456.086957,700.852547 415,684.283929 415,651.146693 Z"/>
-      </svg>
     </div>
-  </div>
-  <section class="section wrap">
-    <h2>What it does</h2>
-    <div class="features">
-      <div><h3>Syncs both ways</h3><p>Add, edit and delete bookmarks on your Mac or on the web. Changes made in one place appear in the other.</p></div>
-      <div><h3>Keeps a PDF of the page</h3><p>New bookmarks are archived as PDF automatically, so you still have the page if the site goes away.</p></div>
-      <div><h3>Covers the Pinboard details</h3><p>Edit titles, notes and tags, and set each bookmark as public or private, read or to read.</p></div>
-      <div><h3>Sorts itself</h3><p>Smart folders gather your Recent, Unread, Untagged and Private bookmarks.</p></div>
+    <section class="section wrap">
+      <h2>Features</h2>
+      <div class="features">
+        <div>
+          <h3>Proven track record</h3>
+          <p>We are not a fly-by drifter. We have been here for a decade. We provided free updates: <a href="https://www.cocoa.productions/altershot">Altershot</a> (10 years), <a href="https://www.cocoa.productions/caffeine++">Caffeine++</a> (4 years), <a href="https://www.cocoa.productions/pinbook">Pinbook</a> (3 years), <a href="https://www.cocoa.productions/linkedit">LinkEdit</a> (1 year).</p>
+        </div>
+        <div>
+          <h3>New Pinboard client</h3>
+          <p><a href="https://pinboard.in">Pinboard</a> is not going anywhere, and it has loyal users. We think it’s the best bookmarking service out there, and we loved that it’s not owned by a giant corporation.</p>
+        </div>
+        <div>
+          <h3>Insanely great</h3>
+          <p>Inspired by best-in-class productivity apps like <a href="https://www.omnigroup.com/omnifocus">OmniFocus</a>, <a href="https://www.dueapp.com/">Due</a>, and <a href="https://redsweater.com/marsedit/">MarsEdit</a>. We used them for years. We want to be just as good. It’s a high bar.</p>
+        </div>
+        <div>
+          <h3>Own your library</h3>
+          <p>Blog posts you read a year ago might not exist today. Links which used to work no longer work. The web is always changing. Start saving everything you find today.</p>
+        </div>
+      </div>
+    </section>
+    
+    <section class="section wrap">
+      <h2>How much does it cost?</h2>
+      <p>The app should be free to install and try in a limited way. A one-time In-App Purchase will unlock lifetime access to every feature of the app. We are still working on the details, and this plan can change, but that’s our aim. It’s a great value for you and near-zero maintenance cost for us, except keeping software updated.</p>
+    </section>
+
+    <section class="section wrap">
+      <h2>What if I don’t have a Pinboard account?</h2>
+      <p>Bookmarklist was made as a standalone bookmarking manager, and if you are not interested in the Pinboard service, you can use Bookmarklist iCloud sync.</p>
+      <p><a href="/support/">Read how sync works</a></p>
+    </section>
+
+    <section class="section wrap">
+      <h2>What about Read Later?</h2>
+      <p>We remember Instapaper. We tried living with Safari Reading List. We are not happy with either of them. Reading List simply erases its cache whenever it wants to, even on devices with huge storage. Bookmarklist can fix it. We would like to add "read later" functionality. That’s an extra goal, and we can’t guarantee it will make it into 1.0.</p>
+    </section>
+
+  </main>
+  <footer>
+    <div class="wrap">
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="https://www.cocoa.productions/">Cocoa Productions</a>
+      </nav>
+      <p>© 2026 Cocoa Productions Ltd. Bookmarklist is an independent app and is not affiliated with Pinboard. Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
     </div>
-  </section>
-  <section class="section wrap">
-    <h2>Careful with your library</h2>
-    <p>If a bookmark was changed in both places, Bookmarklist merges the changes. If many bookmarks disappear from Pinboard at once, sync stops and asks before deleting them from your Mac. Archived PDF files are never deleted by sync.</p>
-    <p>Bookmarks that exist only on your Mac are uploaded as private, unless you marked them as public.</p>
-    <p><a href="/support/">Read how sync works</a></p>
-  </section>
-</main>
-<footer>
-  <div class="wrap">
-    <nav aria-label="Footer">
-      <a href="/">Home</a>
-      <a href="/support/">Support</a>
-      <a href="/privacy/">Privacy</a>
-      <a href="https://www.cocoa.productions/">Cocoa Productions</a>
-    </nav>
-    <p>© 2026 Cocoa Productions Ltd. Bookmarklist is an independent app and is not affiliated with Pinboard. Mac and macOS are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
-  </div>
-</footer>
+  </footer>
 </body>
 </html>
