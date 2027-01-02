@@ -1,3 +1,7 @@
-# Only for previewing on your Mac. GitHub publishes the HTML files as they are.
-port: 4001 # cocoa.productions uses 4000, so both can run at once
+title: Bookmarklist
+description: An offline-first bookmarks app
+url: https://bookmarklist.app
+
+# Port for previewing on your Mac: cocoa.productions uses 4000, so both can run at once
+port: 4001
 exclude: [Gemfile, Gemfile.lock]
